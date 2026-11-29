@@ -1,4 +1,6 @@
 # Podcast Discovery Changelog  
+### 2026-11-29  
+- Updated podcast 'Julestemning med Live og Ronny' (`julestemning`)  
 ### 2026-11-27  
 - Updated podcast 'Hallo Bablo' (`hallo_bablo`)  
 ### 2026-11-25  
