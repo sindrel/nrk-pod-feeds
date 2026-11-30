@@ -1,4 +1,6 @@
 # Podcast Discovery Changelog  
+### 2026-11-30  
+- Updated podcast 'Kompass' (`kompass`)  
 ### 2026-11-29  
 - Updated podcast 'Julestemning med Live og Ronny' (`julestemning`)  
 ### 2026-11-27  
