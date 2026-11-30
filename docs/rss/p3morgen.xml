@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:24:59 +0000</lastBuildDate>
-    <pubDate>Fri, 27 Nov 2026 10:00:00 +0100</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:38:54 +0000</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 10:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/bves9kUqiqg2krwAadju1wvenvlLJmUI9qqQv4QrB8rA.jpg"/>
+    <item>
+      <title>Velkommen til «Secret santa»</title>
+      <description><![CDATA[Vår hemmelige nissekonkurranse er tilbake! Skjønner du hvem som skjuler seg bak hintene, kan du vinne en P3morgen-kopp fylt med julegodt. Bli med på gjettingen!]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/p3morgen/70160cee-2e3b-4b84-8bea-7f132074ecd7_2663cdad-9edf-419d-a011-4e0f695dd9d2_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/p3morgen/70160cee-2e3b-4b84-8bea-7f132074ecd7_2663cdad-9edf-419d-a011-4e0f695dd9d2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>38:18</itunes:duration>
+      <pubDate>Mon, 30 Nov 2026 10:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/2WrndQIO84Z1mA51ggTEMgpaubod5t1-Nw00IsBur5lA.jpg"/>
+    </item>
     <item>
       <title>Arin har aldri skjønt juletreprosessen</title>
       <description><![CDATA[Tannlege skal bli billigere, vi skal dele ut plasser til P3ekspressen, og Arin skjønner ikke helt greien med juletre. En deilig fredagsmeny med andre ord!]]></description>
@@ -92,15 +101,6 @@
       <itunes:duration>43:28</itunes:duration>
       <pubDate>Tue, 17 Nov 2026 10:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/GBIi36Iplk1Htq4TJlhZRAClX3UB7tCguETndL-JEf0A.jpg"/>
-    </item>
-    <item>
-      <title>Odd-Magnus typecastet som nazi</title>
-      <description><![CDATA[Er det et kompliment å blir castet til å spille nazi? Det må vi spørre Odd-Magnus Williamson om, som kommer for å snakke om den nye serien «Vikinger vs. nazister»]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/p3morgen/3cfd9a8f-38d9-4791-b6b0-8a19b87b1184_d0954dd1-12b6-4c49-adb1-150aa3cbcc44_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/p3morgen/3cfd9a8f-38d9-4791-b6b0-8a19b87b1184_d0954dd1-12b6-4c49-adb1-150aa3cbcc44_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>46:52</itunes:duration>
-      <pubDate>Mon, 16 Nov 2026 10:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/FWLB7eNy6643aZyICMhILAji69Q4HDzI5ki_ups1O7UA.jpg"/>
     </item>
   </channel>
 </rss>

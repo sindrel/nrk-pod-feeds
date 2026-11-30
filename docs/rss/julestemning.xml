@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:26:43 +0000</lastBuildDate>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:38:40 +0000</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAgK1R8WfsyVee1xJB96wR-w.jpg"/>
+    <item>
+      <title>Lives helsereise</title>
+      <description><![CDATA[I dag er det Live som har helsenytt. Mens Ronny kommer med en musikalsk utfordring som vil prege hele førjulstiden til Live.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/2bdefae2-df15-4426-bd61-cf06f31c0647_18b61f47-eeec-4eba-9a1d-786278a847b7_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/2bdefae2-df15-4426-bd61-cf06f31c0647_18b61f47-eeec-4eba-9a1d-786278a847b7_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>29:27</itunes:duration>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAgK1R8WfsyVee1xJB96wR-w.jpg"/>
+    </item>
     <item>
       <title>Å du salige førjulstid</title>
       <description><![CDATA[Endelig Julestemning igjen! Ronny har vært syk, så nå inviterer Live til frokost med julekalendre fra gamle dager. ]]></description>
@@ -92,15 +101,6 @@
       <itunes:duration>32:52</itunes:duration>
       <pubDate>Wed, 17 Dec 2025 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/RHm5FJEMqzPNfIovn_LwGw8B_QRMqPT5e7OWJH3YJnpA.jpg"/>
-    </item>
-    <item>
-      <title>Samvittigheten ringer</title>
-      <description><![CDATA[Å bli fridd til under Die Hard, Ronnys samvittighet ringer, verdens varmeste innboks og malplassert tekst i korsang.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/256ff654-32c0-4807-aff6-5432c09807dd_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/julestemning/256ff654-32c0-4807-aff6-5432c09807dd_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>33:07</itunes:duration>
-      <pubDate>Tue, 16 Dec 2025 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/M7gye3hybrSlag8jSxeb9Qe6gDHnXZmH-EP_voxNsbig.jpg"/>
     </item>
   </channel>
 </rss>

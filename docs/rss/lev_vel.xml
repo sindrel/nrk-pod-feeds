@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:24:49 +0000</lastBuildDate>
-    <pubDate>Fri, 27 Nov 2026 05:00:00 +0100</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:38:48 +0000</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 05:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/jfu8sSe8SMo3PXHHjDZp4wtRLak8CEf7q1G1LKz94A_Q.jpg"/>
+    <item>
+      <title>På hjertet: Smågodtsmell</title>
+      <description><![CDATA[Lytterne har sendt inn merkelige snacks-forslag, og Linnéa har fått en ny «obsession».]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/lev_vel/033bb3aa-3f37-4402-b70a-3a531d3180d4_5b533065-a8e3-40e0-9869-9cc020a9e2a0_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/lev_vel/033bb3aa-3f37-4402-b70a-3a531d3180d4_5b533065-a8e3-40e0-9869-9cc020a9e2a0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>26:46</itunes:duration>
+      <pubDate>Mon, 30 Nov 2026 05:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/RPyy1A2Jk0-GzpcdlrScEgd0MiLbJJHJXlmglZ5KjM1g.jpg"/>
+    </item>
     <item>
       <title>På hjertet: Matfokuset i julen</title>
       <description><![CDATA[Hvordan er det å ha et anstrengt forhold til mat når det nærmer seg jul? Linnéa deler sine erfaringer.]]></description>
@@ -92,16 +101,6 @@
       <itunes:duration>45:59</itunes:duration>
       <pubDate>Sun, 25 Oct 2026 05:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/RPyy1A2Jk0-GzpcdlrScEgd0MiLbJJHJXlmglZ5KjM1g.jpg"/>
-    </item>
-    <item>
-      <title>Matstøy</title>
-      <description><![CDATA[Hvorfor tenker noen på mat hele tiden, mens andre kan glemme å spise i løpet av en hel dag?
-Samira Lekhal, spesialist i indremedisin gir oss et innblikk i hva som påvirker vår sult og appetitt.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/lev_vel/8f837a23-98b9-418c-b21d-122710ee9653_c3ff096d-e11c-4e57-9d30-708a6c8d63f8_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/lev_vel/8f837a23-98b9-418c-b21d-122710ee9653_c3ff096d-e11c-4e57-9d30-708a6c8d63f8_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>44:39</itunes:duration>
-      <pubDate>Wed, 21 Oct 2026 05:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/jfu8sSe8SMo3PXHHjDZp4wtRLak8CEf7q1G1LKz94A_Q.jpg"/>
     </item>
   </channel>
 </rss>
