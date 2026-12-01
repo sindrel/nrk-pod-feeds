@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 25 Nov 2026 15:38:02 +0000</lastBuildDate>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:20:35 +0000</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/En_xP2amWxAhDtLbn8lnsgvmzEN1nzWO8xdy1x65rreA.jpg"/>
+    <item>
+      <title>Goro - med Gunn Marit Nisja</title>
+      <description><![CDATA[Mat er mye mer enn mat, hevder forfatter og kokk Gunn Marit Nisja.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/d49bb398-709c-4eb4-904f-393a7e95dd1c_3e101682-d951-41c0-97e0-f6506f9702c7_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/d49bb398-709c-4eb4-904f-393a7e95dd1c_3e101682-d951-41c0-97e0-f6506f9702c7_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>02:26</itunes:duration>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/Ly14kpNQz-45MmdbQ6ry2wgPgJfxEni9KvsX3wb0FY_Q.jpg"/>
+    </item>
     <item>
       <title>Kvile augo - med Marie Tveiten</title>
       <description><![CDATA[- Før lurde eg skikkeleg på kva mi mommo meinte da ho sa  at noko var godt å kvile augo på. No veit eg det, fortel Marie Tveiten.
@@ -93,15 +102,6 @@
       <itunes:duration>02:43</itunes:duration>
       <pubDate>Wed, 28 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/Kv-IQXhH9yhLGWkwFe8DtQahtEaWOlUdS7bZKP-WDEhA.jpg"/>
-    </item>
-    <item>
-      <title>Paraply - med Sigrun Loe Sparboe</title>
-      <description><![CDATA[Det er med folk som med paraplyer, mener Sigrun Loe Sparboe. Det er fort gjort å glemme av dem.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/1737fb13-ab45-4dea-a65a-c8527c0e5938_08ea40fa-8787-40dd-a736-02a8217e32b6_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/1737fb13-ab45-4dea-a65a-c8527c0e5938_08ea40fa-8787-40dd-a736-02a8217e32b6_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>03:05</itunes:duration>
-      <pubDate>Tue, 27 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/YKifrZnLK0bkOj4xrHgkjASL_pSlg5mmx7LyQ1xT8a0w.jpg"/>
     </item>
   </channel>
 </rss>
