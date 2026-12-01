@@ -1,4 +1,6 @@
 # Podcast Discovery Changelog  
+### 2026-12-01  
+- Podcast 'Kringkastingsorkestret ' is considered obsolete and will be ignored in the future (`kringkastingsorkestret_`)  
 ### 2026-11-30  
 - Updated podcast 'Kompass' (`kompass`)  
 ### 2026-11-29  
