@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:38:48 +0000</lastBuildDate>
-    <pubDate>Mon, 30 Nov 2026 05:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:08:07 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 05:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/jfu8sSe8SMo3PXHHjDZp4wtRLak8CEf7q1G1LKz94A_Q.jpg"/>
+    <item>
+      <title>Når bør du slå opp med en venn? </title>
+      <description><![CDATA[Dårlige vennskap og hvordan avslutte det? Psykolog Frode Thuen gir sine råd. ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/lev_vel/3d394d18-8559-45b3-a3e4-7c59fdf29f65_ad6f8fdd-7fd0-43dc-9d0c-096c2bbee54c_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/lev_vel/3d394d18-8559-45b3-a3e4-7c59fdf29f65_ad6f8fdd-7fd0-43dc-9d0c-096c2bbee54c_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>45:14</itunes:duration>
+      <pubDate>Wed, 02 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/jfu8sSe8SMo3PXHHjDZp4wtRLak8CEf7q1G1LKz94A_Q.jpg"/>
+    </item>
     <item>
       <title>På hjertet: Smågodtsmell</title>
       <description><![CDATA[Lytterne har sendt inn merkelige snacks-forslag, og Linnéa har fått en ny «obsession».]]></description>
@@ -92,15 +101,6 @@
       <itunes:duration>45:13</itunes:duration>
       <pubDate>Wed, 28 Oct 2026 05:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/jfu8sSe8SMo3PXHHjDZp4wtRLak8CEf7q1G1LKz94A_Q.jpg"/>
-    </item>
-    <item>
-      <title>Er det snobbete å hate på «Verity»?</title>
-      <description><![CDATA[Linnéa, Adelina og Ingrid går i dybden på boktober-boka «Verity» av Colleen Hoover. Hva synes de egentlig, og hvorfor er den så populær? ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/lev_vel/96a64871-6461-4c79-a648-7164612c7987_0fc8315f-027f-4cad-af50-7b1f05ccb5bd_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/lev_vel/96a64871-6461-4c79-a648-7164612c7987_0fc8315f-027f-4cad-af50-7b1f05ccb5bd_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>45:59</itunes:duration>
-      <pubDate>Sun, 25 Oct 2026 05:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/RPyy1A2Jk0-GzpcdlrScEgd0MiLbJJHJXlmglZ5KjM1g.jpg"/>
     </item>
   </channel>
 </rss>

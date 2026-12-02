@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:38:54 +0000</lastBuildDate>
-    <pubDate>Mon, 30 Nov 2026 10:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:08:16 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 10:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/bves9kUqiqg2krwAadju1wvenvlLJmUI9qqQv4QrB8rA.jpg"/>
+    <item>
+      <title>Vi skal arrangere verdens beste luciatog</title>
+      <description><![CDATA[I dag kommer vi med store nyheter! Vi skal nemlig arrangere et spesielt luciatog, og vi vil ha deg med på reisen!]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/p3morgen/133fe9a7-7a47-4e62-8e2d-d41151849d80_cc80c622-65b8-4de5-96e5-0cad80f5d214_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/p3morgen/133fe9a7-7a47-4e62-8e2d-d41151849d80_cc80c622-65b8-4de5-96e5-0cad80f5d214_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>41:04</itunes:duration>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MRcbSK51DxPaTqJSS2BU4gFYsyGGYSggQ1-w-3NOY2lA.jpg"/>
+    </item>
     <item>
       <title>Velkommen til «Secret santa»</title>
       <description><![CDATA[Vår hemmelige nissekonkurranse er tilbake! Skjønner du hvem som skjuler seg bak hintene, kan du vinne en P3morgen-kopp fylt med julegodt. Bli med på gjettingen!]]></description>
@@ -92,15 +101,6 @@
       <itunes:duration>42:45</itunes:duration>
       <pubDate>Wed, 18 Nov 2026 10:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/Jmruuzbc_bZWeNOmbq0hIQ7MKKVh5GYNAtdfi2P-ibxw.jpg"/>
-    </item>
-    <item>
-      <title>Vi har fått GTA-dilla</title>
-      <description><![CDATA[Alt vi tenker på er GTA! Det finnes variant av Norge i rollespillet GTA Norge, der finnes kriminalitet i GTA stil, men også ekte mennesker som driver et lite bilverksted, vi må høre mer!]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/p3morgen/cea163f4-8991-4dbf-b2c8-258e681b6003_cc474bb6-48f9-49c2-8d5f-46ae7694345f_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/p3morgen/cea163f4-8991-4dbf-b2c8-258e681b6003_cc474bb6-48f9-49c2-8d5f-46ae7694345f_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>43:28</itunes:duration>
-      <pubDate>Tue, 17 Nov 2026 10:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/GBIi36Iplk1Htq4TJlhZRAClX3UB7tCguETndL-JEf0A.jpg"/>
     </item>
   </channel>
 </rss>

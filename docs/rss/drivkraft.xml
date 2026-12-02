@@ -8,10 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:20:21 +0000</lastBuildDate>
-    <pubDate>Tue, 01 Dec 2026 13:11:00 +0100</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:07:49 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 12:15:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/ECKert5VSxC1-k29CwbWFAjg4EiyVyRCO5g4y9UH5BSA.jpg"/>
+    <item>
+      <title>Herbjørg Wassmo</title>
+      <description><![CDATA[– Virkeligheten dasker meg rundt ørene av og til, forteller den bestselgende forfatteren.
+]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/drivkraft/1001c609-ce96-45cc-8346-ecbdd6154525_bfe46f9e-478c-4d51-a7e3-72f335670653_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/drivkraft/1001c609-ce96-45cc-8346-ecbdd6154525_bfe46f9e-478c-4d51-a7e3-72f335670653_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>57:00</itunes:duration>
+      <pubDate>Wed, 02 Dec 2026 12:15:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/Wdu5VEaZl2AeDmE4GASKCQwYuecMeqLN-4XgFZSxeO4g.jpg"/>
+    </item>
     <item>
       <title>Jens Harald Eliassen</title>
       <description><![CDATA[– At HIV-positive med riktig behandling kan IKKE smitte, er det viktigste jeg har å si, forteller designeren som har levd med HIV siden 1980-tallet. ]]></description>
@@ -93,17 +103,6 @@
       <itunes:duration>56:57</itunes:duration>
       <pubDate>Wed, 11 Nov 2026 13:45:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/K41gH8OUl7qMieqiqdFtJQEDTZfMxkZi97iK-ik6irqQ.jpg"/>
-    </item>
-    <item>
-      <title>Knut Høibraaten</title>
-      <description><![CDATA[
-_ Bergenspatrioten jukset seg til fotballagent lisens.
-]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/drivkraft/e429b9aa-a1c6-43f5-a0f6-079037b0a713_ecb9c2ba-fe17-4542-80ac-45a05343a9f2_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/drivkraft/e429b9aa-a1c6-43f5-a0f6-079037b0a713_ecb9c2ba-fe17-4542-80ac-45a05343a9f2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>57:29</itunes:duration>
-      <pubDate>Mon, 09 Nov 2026 14:30:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/lIvh7O1dXCbNiSScplh3Ig0KUgi17wWyQl9k4lNugVvg.jpg"/>
     </item>
   </channel>
 </rss>

@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:20:27 +0000</lastBuildDate>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:07:56 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAgK1R8WfsyVee1xJB96wR-w.jpg"/>
+    <item>
+      <title>Orgelstjerne på besøk</title>
+      <description><![CDATA[Den første bomba går av i Ronnys badebombekalender, og Lives orgelmentor Victoria Ulriksen kommer innom kottet.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/1728ac77-8313-4743-81a9-45ad2b41eb5a_172ebac8-adfd-4ea2-97d6-769972076198_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/1728ac77-8313-4743-81a9-45ad2b41eb5a_172ebac8-adfd-4ea2-97d6-769972076198_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>31:53</itunes:duration>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/QgUo7tQY1C5xby1MKBu7eQXAMTlhQQVm81qZU_CerOGg.jpg"/>
+    </item>
     <item>
       <title>Slaget om slaget</title>
       <description><![CDATA[Nissen har pyntet huset til Ronny over natta, vi skal kåre det beste julekakeslaget, og det er litt skilsmissestemning i pipa.]]></description>
@@ -92,15 +101,6 @@
       <itunes:duration>52:33</itunes:duration>
       <pubDate>Fri, 19 Dec 2025 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/o8Xtv_CUEXmnjWjwiCvd3gfRH4rsjhvR1JOd9IyAkZvA.jpg"/>
-    </item>
-    <item>
-      <title>Kryss det av!</title>
-      <description><![CDATA[Ronny må starte dagen langt utenfor komfortsonen, og Live har laget en streng sang for at han skal komme i mål til jul.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/d6005e23-1832-424e-805e-231832224e9d_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/julestemning/d6005e23-1832-424e-805e-231832224e9d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>30:16</itunes:duration>
-      <pubDate>Thu, 18 Dec 2025 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/GFnVQ5fdKix8L6WMeq9j5AJPgmWDyMgP0giJwvisRV-w.jpg"/>
     </item>
   </channel>
 </rss>
