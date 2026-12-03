@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:08:21 +0000</lastBuildDate>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:12:06 +0000</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    <item>
+      <title>Hvem er mest dra-til-tryne?</title>
+      <description><![CDATA[Vi har med Nina Gjertsen som vikar, rett fra julebord! Hun konfronteres av Freddy McFlurry og det blir rare anbefalinger i spaltespalten.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/64d8f324-3929-4d7f-94eb-45edce087c3d_38497b4f-da2c-4b79-9479-4578b3be95a3_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/64d8f324-3929-4d7f-94eb-45edce087c3d_38497b4f-da2c-4b79-9479-4578b3be95a3_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>41:10</itunes:duration>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    </item>
     <item>
       <title>Vi kom oss ikke til Svalbard</title>
       <description><![CDATA[Anna er sjuk, men regjeringa er med. Vi lukter på Daniels finger, Finn Gledes julekalender ruller videre og Sofie skal finne en kjendis i Wikipedia. ]]></description>
@@ -92,15 +101,6 @@
       <itunes:duration>48:58</itunes:duration>
       <pubDate>Fri, 20 Nov 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/z2il1p-ikZ7XKRs7uMPCmg0Tz_qkX4Ptg4Ol7Q1X4RoA.jpg"/>
-    </item>
-    <item>
-      <title>Anna har en idé (not)</title>
-      <description><![CDATA[Vi får besøk av Norges beste lydeffekt-mann, Daniel har spilt GTA og Anna har en idé som egentlig ikke er en idé.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/94f83a58-b3e0-42e8-8d6c-857bbad44939_52492342-da3b-42fc-a850-2bd5e4d5be84_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/siesta/94f83a58-b3e0-42e8-8d6c-857bbad44939_52492342-da3b-42fc-a850-2bd5e4d5be84_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>43:44</itunes:duration>
-      <pubDate>Thu, 19 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
     </item>
   </channel>
 </rss>

@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:20:18 +0000</lastBuildDate>
-    <pubDate>Tue, 01 Dec 2026 19:00:00 +0100</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:11:16 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 19:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/DuyAZ-jyQoMEGx5DBKTudwoC9KCbJiip0XEP_t6DBasw.jpg"/>
+    <item>
+      <title>AP vraker Nobelkomiteens leder</title>
+      <description><![CDATA[Nobelkomiteens nåværende leder Jørgen Watne Frydnes er vraket etter intern strid i Ap. Det er første gang en leder av Nobelkomiteen er vraket på denne måten.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/dagsnytt_atten/6a7c348a-ea1c-4dd3-8ed2-dcbc94981d08_b9a012b8-4591-418f-b1d7-c69d7d332ec4_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/6a7c348a-ea1c-4dd3-8ed2-dcbc94981d08_b9a012b8-4591-418f-b1d7-c69d7d332ec4_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>59:02</itunes:duration>
+      <pubDate>Wed, 02 Dec 2026 19:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/518CFJLmc2LlOtDbfZMJJwI4w9xT3iJ-dobPguYL58Gw.jpg"/>
+    </item>
     <item>
       <title>Nobel-strid i Arbeiderpartiet</title>
       <description><![CDATA[Lederen av Den Norske Nobelkomité, Jørgen Watne Frydnes, kan bli vraket.]]></description>
@@ -98,15 +107,6 @@
       <itunes:duration>58:59</itunes:duration>
       <pubDate>Thu, 19 Nov 2026 19:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/494YYhOOzw8tE7eCSRWlHQ8YTUDp-YuohUXqt5T6xPfg.jpg"/>
-    </item>
-    <item>
-      <title>Historisk møte</title>
-      <description><![CDATA[Toppmøtet mellom Donald Trump, Vladimir Putin og Xi Jinping har startet i Shnezhen i Kina i dag.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/dagsnytt_atten/ef2798f2-b363-4744-ab4c-5bf631e29320_5b5f091b-a189-47cd-8f42-bb6377bd2a85_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/ef2798f2-b363-4744-ab4c-5bf631e29320_5b5f091b-a189-47cd-8f42-bb6377bd2a85_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>59:01</itunes:duration>
-      <pubDate>Wed, 18 Nov 2026 19:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/74G7UVdekVFxlEEbuzm0bQtnIprlHZEjsujZtdEQVxqA.jpg"/>
     </item>
   </channel>
 </rss>
