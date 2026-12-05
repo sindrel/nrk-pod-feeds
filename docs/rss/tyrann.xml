@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
   <channel>
-    <title>De 4 siste fra Tyrann</title>
+    <title>De 5 siste fra Tyrann</title>
     <link>https://sindrel.github.io/nrk-pod-feeds</link>
-    <description>Uoffisiell feed med de siste 4 episodene fra podkasten Tyrann. Opphavsrett på innhold eies av NRK og ev. andre rettighetshavere. Se https://radio.nrk.no/podkast/tyrann for mer informasjon.</description>
+    <description>Uoffisiell feed med de siste 5 episodene fra podkasten Tyrann. Opphavsrett på innhold eies av NRK og ev. andre rettighetshavere. Se https://radio.nrk.no/podkast/tyrann for mer informasjon.</description>
     <itunes:explicit>no</itunes:explicit>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sat, 28 Nov 2026 13:00:56 +0000</lastBuildDate>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:44:54 +0000</lastBuildDate>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/mEsD2gjWKWyF0ObWYunN7Aoe3owpZh5t5Nnxik0lcmkg.jpg"/>
     <item>
@@ -52,6 +52,15 @@ Historienet.dk: “Belgiens konge dræbte 10 millioner” og “Deres styre stå
       <enclosure url="https://podkast.nrk.no/fil/tyrann/1f008480-2dcb-47ae-9438-914ba4b7ef1e_dcc34f0a-ea9a-43fa-93ea-ee5c52a9c481_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>26:21</itunes:duration>
       <pubDate>Sat, 28 Nov 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/_v7zTDvr4OYCnKi8DU-cBAmLLzG73JtV0_-uRniQvm8g.jpg"/>
+    </item>
+    <item>
+      <title>Leopold II (4:6)</title>
+      <description><![CDATA[En misjonær vil se på Leopolds såkalte humanitære prosjekt, idet den skruppelløse kongen har begynt å lukte virkelig store penger.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/tyrann/b4e157b1-987c-457e-9c13-1c78f436135f_914e688b-b713-4186-a7e6-b2122b3978ec_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/tyrann/b4e157b1-987c-457e-9c13-1c78f436135f_914e688b-b713-4186-a7e6-b2122b3978ec_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>32:57</itunes:duration>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/_v7zTDvr4OYCnKi8DU-cBAmLLzG73JtV0_-uRniQvm8g.jpg"/>
     </item>
   </channel>
