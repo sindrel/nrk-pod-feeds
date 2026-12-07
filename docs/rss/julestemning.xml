@@ -8,10 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sun, 06 Dec 2026 10:24:59 +0000</lastBuildDate>
-    <pubDate>Sun, 06 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:35:25 +0000</lastBuildDate>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAgK1R8WfsyVee1xJB96wR-w.jpg"/>
+    <item>
+      <title>Isbading av julesang</title>
+      <description><![CDATA[Vi kickstarter mandagen med “Drei Haselnüsse”, Live har isbadet en julesang og Juleretten settes for første gang i år.
+]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/f65602b5-e67a-4483-be64-697a8c78ad16_6b1aaa2b-44ff-4974-af70-22268ea66514_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/f65602b5-e67a-4483-be64-697a8c78ad16_6b1aaa2b-44ff-4974-af70-22268ea66514_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>32:04</itunes:duration>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/lxvF3ilWu1iSFzUjQ0TQpQIFtb8BGHt3uPGgl-nnEIDg.jpg"/>
+    </item>
     <item>
       <title>Søndag hos Nelvik</title>
       <description><![CDATA[På andre søndag i advent har Ronny tatt med gaver hjem til Live. Og Live har laget musikalske gaver med SKAAR og Kristoffer Lo.]]></description>
@@ -92,15 +102,6 @@
       <itunes:duration>31:15</itunes:duration>
       <pubDate>Wed, 24 Dec 2025 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/DUodQxALdliZ7IDfZVwAAw7wyonpyQbet0BrIxYS7z5A.jpg"/>
-    </item>
-    <item>
-      <title>Grøten før grøten</title>
-      <description><![CDATA[Det er episoden før episoden, med en vakker kjærlighetshistorie i pipa og Julestemnings egen “Grevinnen og hovmesteren”.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/0f62fc92-5632-4e8c-a2fc-9256324e8cc3_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/julestemning/0f62fc92-5632-4e8c-a2fc-9256324e8cc3_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>30:14</itunes:duration>
-      <pubDate>Tue, 23 Dec 2025 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/hVOJLZlSRK-Ldnjo1CLDLwpsB_yjQloGL6wf5k9PLCMA.jpg"/>
     </item>
   </channel>
 </rss>

@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:42:46 +0000</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 10:00:00 +0100</pubDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:35:39 +0000</lastBuildDate>
+    <pubDate>Mon, 07 Dec 2026 10:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/bves9kUqiqg2krwAadju1wvenvlLJmUI9qqQv4QrB8rA.jpg"/>
+    <item>
+      <title>Vi har besøk av Kjell fra «Olsenbanden Jr.»</title>
+      <description><![CDATA[Husker du Olsenbanden Jr.? I dag får vi besøk av selveste Kjell, også kjent som Thomas Engeset. Det gledes!]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/p3morgen/466eb428-9710-490e-a56d-74e051b993a2_8d626bbc-8d06-4e2b-a797-50336dde7ec7_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/p3morgen/466eb428-9710-490e-a56d-74e051b993a2_8d626bbc-8d06-4e2b-a797-50336dde7ec7_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>39:31</itunes:duration>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/llUBo1C4wK0UgTs2-YxJdwxKHJzU5sHYRdu-PWo_Px7Q.jpg"/>
+    </item>
     <item>
       <title>Årets første hemmelige nisse avsløres!</title>
       <description><![CDATA[Hvem er den hemmelige gjesten vi får besøk av denne uken? I dag kommer hen endelig! Hvem tror du at det er?]]></description>
@@ -92,15 +101,6 @@
       <itunes:duration>42:32</itunes:duration>
       <pubDate>Mon, 23 Nov 2026 10:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/DGQ6qIsHCjqmWQ1CN8TC5QOfKFSrrL0Ii4AyIjFe4UTw.jpg"/>
-    </item>
-    <item>
-      <title>P3morgen taxiservice</title>
-      <description><![CDATA[400 000 kollektivreisende står uten et alternativ når t-banen er stengt i hovedstaden. Vi tar saken, og har sendt Hedda ut i en bil for å plukke opp deg som trenger skyss! Send oss en melding om du trenger å bli plukket opp!]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/p3morgen/af12f033-91f2-47bd-b805-34d51d97e130_8a06a76b-bff9-475e-8fc1-38f5f60fbc97_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/p3morgen/af12f033-91f2-47bd-b805-34d51d97e130_8a06a76b-bff9-475e-8fc1-38f5f60fbc97_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>43:03</itunes:duration>
-      <pubDate>Fri, 20 Nov 2026 10:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/GBIi36Iplk1Htq4TJlhZRAClX3UB7tCguETndL-JEf0A.jpg"/>
     </item>
   </channel>
 </rss>
