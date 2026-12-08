@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:08:05 +0000</lastBuildDate>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:15:09 +0000</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/En_xP2amWxAhDtLbn8lnsgvmzEN1nzWO8xdy1x65rreA.jpg"/>
+    <item>
+      <title>Jolegåva - med Marie Tveiten</title>
+      <description><![CDATA[Kor tidleg i forhaldet kan ein kjøpe jolegåve til kvarandre, undrar musikaren og forfatteren Marie Tveiten.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/398a5c09-a91a-4076-8137-9c33b697d9d9_5f145561-62d4-46d9-bffd-56f13ed5a15b_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/398a5c09-a91a-4076-8137-9c33b697d9d9_5f145561-62d4-46d9-bffd-56f13ed5a15b_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>02:54</itunes:duration>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/t_oBRSQPU0b_s9PNphNWhg7Bv8PSti4zW1tjvPNj0pCA.jpg"/>
+    </item>
     <item>
       <title>Julesyndrom- med Ann Helen Kolås Ingebrigtsen</title>
       <description><![CDATA[Kva med oss som ikkje er så hekta på jul, undrar forfattaren Ann Helen Kolås Ingebrigtsen. ]]></description>
@@ -93,15 +102,6 @@
       <itunes:duration>02:35</itunes:duration>
       <pubDate>Wed, 04 Nov 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/mTK509RkSftPrg2n5FaVngc2T97fS6iQybFe81bD-G0Q.jpg"/>
-    </item>
-    <item>
-      <title>Stillasfilosofi - med Terje Torkildsen</title>
-      <description><![CDATA[Det er mangt en kan tenke på i et stillas, forteller komiker og forfatter Terje Torkildsen.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/7f08cc09-e336-4b3b-80c9-eae4cbd5731a_94dbe150-d421-4c8a-8932-889874f80caf_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/7f08cc09-e336-4b3b-80c9-eae4cbd5731a_94dbe150-d421-4c8a-8932-889874f80caf_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>02:48</itunes:duration>
-      <pubDate>Tue, 03 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/MIaaiCXe_AzVkp3CFJ-YoA41qjANNIq2JqgQomYQq87Q.jpg"/>
     </item>
   </channel>
 </rss>
