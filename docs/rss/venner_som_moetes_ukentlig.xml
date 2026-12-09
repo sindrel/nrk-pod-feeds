@@ -1,17 +1,27 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
   <channel>
-    <title>De 6 siste fra Venner som møtes ukentlig</title>
+    <title>De 7 siste fra Venner som møtes ukentlig</title>
     <link>https://sindrel.github.io/nrk-pod-feeds</link>
-    <description>Uoffisiell feed med de siste 6 episodene fra podkasten Venner som møtes ukentlig. Opphavsrett på innhold eies av NRK og ev. andre rettighetshavere. Se https://radio.nrk.no/podkast/venner_som_moetes_ukentlig for mer informasjon.</description>
+    <description>Uoffisiell feed med de siste 7 episodene fra podkasten Venner som møtes ukentlig. Opphavsrett på innhold eies av NRK og ev. andre rettighetshavere. Se https://radio.nrk.no/podkast/venner_som_moetes_ukentlig for mer informasjon.</description>
     <itunes:explicit>no</itunes:explicit>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:08:27 +0000</lastBuildDate>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:27:11 +0000</lastBuildDate>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/bWkIt0jcqHmn1nU4VHMgPwcCMKj8GBRqjU-HbAL4Uvtw.jpg"/>
+    <item>
+      <title>En bønn til rumpehullet </title>
+      <description><![CDATA[Karsten har fått superkrefter, Martha viser den såreste loggen hun har på telefonen og Annika må stole på rumpehullet sitt. 
+]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/venner_som_moetes_ukentlig/3f36806a-8d77-4d64-9e2b-65295310f273_2a706d50-ea4c-4293-8356-d1f9d9dc2e58_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/venner_som_moetes_ukentlig/3f36806a-8d77-4d64-9e2b-65295310f273_2a706d50-ea4c-4293-8356-d1f9d9dc2e58_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>34:47</itunes:duration>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/bWkIt0jcqHmn1nU4VHMgPwcCMKj8GBRqjU-HbAL4Uvtw.jpg"/>
+    </item>
     <item>
       <title>–  Jeg var sint i tre uker</title>
       <description><![CDATA[Martha er fly forbanna, Karsten skylder på «boomers», og Annika må ringe en lytter for å avgjøre en krangel i studio.]]></description>
