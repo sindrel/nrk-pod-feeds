@@ -277,8 +277,8 @@ const feeds = [
   },
   {
     "id": "eventyrerne",
-    "title": "De 10 siste fra Eventyrerne: Jakten på spektralsteinene",
-    "season": null,
+    "title": "De 10 siste fra Eventyrerne",
+    "season": "LATEST_SEASON",
     "enabled": false
   },
   {
