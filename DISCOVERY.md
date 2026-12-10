@@ -1,4 +1,6 @@
 # Podcast Discovery Changelog  
+### 2026-12-10  
+- Updated podcast 'Eventyrerne' (`eventyrerne`)  
 ### 2026-12-08  
 - Updated podcast 'Spor' (`spor`)  
 ### 2026-12-01  
