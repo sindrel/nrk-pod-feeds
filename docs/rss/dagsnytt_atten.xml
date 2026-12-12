@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:17:07 +0000</lastBuildDate>
-    <pubDate>Thu, 10 Dec 2026 19:00:00 +0100</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:23:44 +0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 19:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/DuyAZ-jyQoMEGx5DBKTudwoC9KCbJiip0XEP_t6DBasw.jpg"/>
+    <item>
+      <title>Fortsatt overnatting ved koranskoler</title>
+      <description><![CDATA[Stortinget stemte nei til å forby overnatting ved koranskoler. Ap vil utrede saken videre.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/dagsnytt_atten/10e423eb-ff22-41bf-99c4-e11a0fc1f847_81dbbe47-6f4f-4eaf-8be4-21daddacedd4_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/10e423eb-ff22-41bf-99c4-e11a0fc1f847_81dbbe47-6f4f-4eaf-8be4-21daddacedd4_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>59:03</itunes:duration>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/Wckw3SvQ-wwvwp7SzM4qpAVaBe3Cx9eDmRP-OLs1CJgg.jpg"/>
+    </item>
     <item>
       <title>Nobels fredspris delt ut i dag</title>
       <description><![CDATA[Fredsprisvinner Navi Pillay sier at hun står for arbeidet som leder av etterforskningen av Gaza-krigen.]]></description>
@@ -92,15 +101,6 @@
       <itunes:duration>59:02</itunes:duration>
       <pubDate>Mon, 30 Nov 2026 19:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/66upti5LBR92yC4B-j8HbQFq1fNlLlHQxJ3VgUitFySA.jpg"/>
-    </item>
-    <item>
-      <title>Frps alternative budsjett</title>
-      <description><![CDATA[Vil kutte statens utgifter med 63 milliarder kroner.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/dagsnytt_atten/766f4932-c6f4-4dee-9a04-2ea45857e851_471c39c3-1743-41b3-9bf2-6e76e85a5f18_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/766f4932-c6f4-4dee-9a04-2ea45857e851_471c39c3-1743-41b3-9bf2-6e76e85a5f18_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>58:59</itunes:duration>
-      <pubDate>Fri, 27 Nov 2026 19:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/jCmx5RcLN8tvKIx65QAr-AsZcebTSoq8Jq1Us4xEbs1Q.jpg"/>
     </item>
   </channel>
 </rss>
