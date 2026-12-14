@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 10 Dec 2026 18:15:26 +0000</lastBuildDate>
-    <pubDate>Thu, 10 Dec 2026 13:00:00 +0100</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:40:10 +0000</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 13:30:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/aghJd74QdkLhF9Eknn_x3QnK0jSNyi4lx_3UtaBXQz1Q.jpg"/>
+    <item>
+      <title>Iskanten sett fra naturen</title>
+      <description><![CDATA[Iskanten skal vernes lenger sør. Dette har utløst protester, men hva innebærer det sett fra naturen selv?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/7a59f807-b926-433f-829d-19e47e6f86f3_373ae996-faad-48d7-818c-0fb63eb33e09_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/7a59f807-b926-433f-829d-19e47e6f86f3_373ae996-faad-48d7-818c-0fb63eb33e09_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>22:48</itunes:duration>
+      <pubDate>Mon, 14 Dec 2026 13:30:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/1AhCrwpHTQC-BX-iUyYT5wVv1qxRIVIxqLdgKAHbkOlA.jpg"/>
+    </item>
     <item>
       <title>Trumps USA: Raknar det no?</title>
       <description><![CDATA[Nytt rentehopp i USA får Trump til å rase. Samtidig trugar budsjettkrise med ny nedstenging, og Trump surrar frå talarstolen.]]></description>
@@ -94,15 +103,6 @@
       <itunes:duration>56:31</itunes:duration>
       <pubDate>Thu, 26 Nov 2026 14:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/m8hH12ueFV6QLuuiA3A0qAwp1W8eILyFZHG6uZqvok3w.jpg"/>
-    </item>
-    <item>
-      <title>Når eit «hei» kan redde liv</title>
-      <description><![CDATA[Kvifor blir barn og unge kriminelle, og korleis snur vi utviklinga? Små grep avgjer om ein endar som kriminell eller brannkonstabel.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/c4ef56c0-cf73-4c99-a665-b417c995df58_0201f249-3a59-4a11-a16e-1998057dda32_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/c4ef56c0-cf73-4c99-a665-b417c995df58_0201f249-3a59-4a11-a16e-1998057dda32_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>24:01</itunes:duration>
-      <pubDate>Wed, 25 Nov 2026 13:15:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/XU5P-LIu8G4njybpUp7HDQJYl36Ph0ssGiRJD2eOC5Bw.jpg"/>
     </item>
   </channel>
 </rss>

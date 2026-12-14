@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:35:28 +0000</lastBuildDate>
-    <pubDate>Mon, 07 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:40:19 +0000</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/EoJT_rdzPpGdMqizVACGzAM8B8-ytYf6_dcK0t68D1UA.jpg"/>
+    <item>
+      <title>Nys</title>
+      <description><![CDATA[Du kan merke at et nys har meldt sin uspesifiserte ankomst.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kilder_til_begeistring/7f332110-1227-4c3e-b828-e8668dee7275_80f23b3a-5e54-4907-9b0a-f9abf055bc7e_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kilder_til_begeistring/7f332110-1227-4c3e-b828-e8668dee7275_80f23b3a-5e54-4907-9b0a-f9abf055bc7e_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>01:50</itunes:duration>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/k7rCuocAa718yao3_Ce6TwAqga_GQ9te4yxLjJF-9QSA.jpg"/>
+    </item>
     <item>
       <title>Flymat</title>
       <description><![CDATA[10.000 meter over bakken, og akkurat ferdig med å spise.]]></description>
@@ -92,15 +101,6 @@
       <itunes:duration>01:27</itunes:duration>
       <pubDate>Mon, 12 Oct 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/Bg-n2FBEAR_05OQGjLw8pwYHUtQzovN50EoatYinSUMg.jpg"/>
-    </item>
-    <item>
-      <title>Nesespray</title>
-      <description><![CDATA[En tett nese er på mange måter en øvelse i takknemlighet. For med ett blir det så tydelig hva vi ellers tar for gitt.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kilder_til_begeistring/853d275b-c1cc-4ef8-bd27-5bc1ccdef890_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kilder_til_begeistring/853d275b-c1cc-4ef8-bd27-5bc1ccdef890_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>01:22</itunes:duration>
-      <pubDate>Mon, 05 Oct 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/QhHyiatWgYU2Njo7M_hRmw6KGE2JeBlWmyk-SQcJRnQw.jpg"/>
     </item>
   </channel>
 </rss>
