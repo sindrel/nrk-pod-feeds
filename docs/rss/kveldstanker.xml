@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:26:52 +0000</lastBuildDate>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:40:54 +0000</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/En_xP2amWxAhDtLbn8lnsgvmzEN1nzWO8xdy1x65rreA.jpg"/>
+    <item>
+      <title>Tenker på deg - med Stein Midtlund</title>
+      <description><![CDATA[- Telefonlisten min er full av vennskap som er satt på pause, forteller Stein Midtlund.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/f532bb8f-e6df-4707-86fb-d9ec542ae8e8_f82c7e03-05c8-49da-86a2-7dffe389059a_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/f532bb8f-e6df-4707-86fb-d9ec542ae8e8_f82c7e03-05c8-49da-86a2-7dffe389059a_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>02:30</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/74a4XqBpVhSi6YNfmerwTQ_TxQQRyfHaeKsLITEBrEvg.jpg"/>
+    </item>
     <item>
       <title>Spor - med Lena Lindahl</title>
       <description><![CDATA[- Jeg tror vi kan føle oss alene fordi vi ikke ser noen spor vi trenger å se, forteller Lena Lindahl.]]></description>
@@ -93,15 +102,6 @@
       <itunes:duration>03:03</itunes:duration>
       <pubDate>Wed, 11 Nov 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/u4DEViXCzqxv1l8mOqXoDA68rtOTluhok4gH9z6UxWDw.jpg"/>
-    </item>
-    <item>
-      <title>Godhet - med Lena Lindahl</title>
-      <description><![CDATA[Det er så mye ondskap rundt oss at vi fort kan glemme at det finnes mye godhet også, forteller forfatteren Lena Lindahl.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/bae21162-0709-4d24-88ab-6351baaab6a5_420b7409-e098-404b-8d7d-41e71f35a2e3_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/bae21162-0709-4d24-88ab-6351baaab6a5_420b7409-e098-404b-8d7d-41e71f35a2e3_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>03:11</itunes:duration>
-      <pubDate>Tue, 10 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/ZUzTnffMeIYeVXHPrezMyAIgRhMGO8XXqyTxIEpvuOxA.jpg"/>
     </item>
   </channel>
 </rss>

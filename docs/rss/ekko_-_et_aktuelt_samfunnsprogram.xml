@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:40:10 +0000</lastBuildDate>
-    <pubDate>Mon, 14 Dec 2026 13:30:00 +0100</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:40:40 +0000</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 13:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/aghJd74QdkLhF9Eknn_x3QnK0jSNyi4lx_3UtaBXQz1Q.jpg"/>
+    <item>
+      <title>Kostbare meninger</title>
+      <description><![CDATA[Du tror du kan mene hva du vil. Men prisen for å mene noe upopulært kan koste deg venner, familie og fellesskapet i lunsjen.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/236d5221-69b0-4152-989a-865f2c00a5e4_328446ee-b9f5-4588-aa85-0badb6995c10_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/236d5221-69b0-4152-989a-865f2c00a5e4_328446ee-b9f5-4588-aa85-0badb6995c10_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>25:50</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 13:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/paS6OysfOPclkSGhbuuFywD_CxKHiBsV1m04JlUnusjQ.jpg"/>
+    </item>
     <item>
       <title>Iskanten sett fra naturen</title>
       <description><![CDATA[Iskanten skal vernes lenger sør. Dette har utløst protester, men hva innebærer det sett fra naturen selv?]]></description>
@@ -94,15 +103,6 @@
       <itunes:duration>24:54</itunes:duration>
       <pubDate>Mon, 30 Nov 2026 13:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/P92w4GW1cKQGYrJ-VnCzmw_WthdRo5TyD4IUt8dFicPQ.jpg"/>
-    </item>
-    <item>
-      <title>Trumps USA: Venner &amp; fiender</title>
-      <description><![CDATA[Thanksgiving i Det hvite hus: Hvem sitter nærmest presidenten, hvem sitter ved bordenden, og hvem er ikke invitert i år?]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/7d16fd2e-cf0f-407c-81bb-a70d65069f3b_01581995-2f34-43aa-bd70-3ef771999d1a_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/7d16fd2e-cf0f-407c-81bb-a70d65069f3b_01581995-2f34-43aa-bd70-3ef771999d1a_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>56:31</itunes:duration>
-      <pubDate>Thu, 26 Nov 2026 14:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/m8hH12ueFV6QLuuiA3A0qAwp1W8eILyFZHG6uZqvok3w.jpg"/>
     </item>
   </channel>
 </rss>
