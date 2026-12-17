@@ -1,5 +1,7 @@
 # Podcast Discovery Changelog  
 ### 2026-12-17  
+- Updated podcast 'Åpen bok' (`bok_i_p2`)  
+### 2026-12-17  
 - Updated podcast 'Juorre' (`juorre`)  
 ### 2026-12-10  
 - Updated podcast 'Eventyrerne' (`eventyrerne`)  
