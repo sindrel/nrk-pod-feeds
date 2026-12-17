@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:06:19 +0000</lastBuildDate>
-    <pubDate>Wed, 16 Dec 2026 19:00:00 +0100</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:27:11 +0000</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 19:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/DuyAZ-jyQoMEGx5DBKTudwoC9KCbJiip0XEP_t6DBasw.jpg"/>
+    <item>
+      <title>Støre vil bli størst</title>
+      <description><![CDATA[Statsministeren om Ap på sin halvårlige pressekonferanse]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/dagsnytt_atten/978704d4-5f8a-4836-adbb-801053e74c02_9a82cc99-cb9f-431b-9840-9dd131e9a8e5_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/978704d4-5f8a-4836-adbb-801053e74c02_9a82cc99-cb9f-431b-9840-9dd131e9a8e5_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>59:03</itunes:duration>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/p6wpersMxC5YFVWA2svgOwkfhyDjeM2jIEQWz8Gq33fw.jpg"/>
+    </item>
     <item>
       <title>Alvorlig lekkasje i Oslo</title>
       <description><![CDATA[Store deler av hovedstaden er berørt etter lekkasje i et fjernvarmerør i Oslo sentrum. En person er sendt til sykehus med alvorlige brannskader.]]></description>
@@ -92,15 +101,6 @@
       <itunes:duration>59:02</itunes:duration>
       <pubDate>Fri, 04 Dec 2026 19:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/JVk3RiKuPNUGiFNX41LwhwyGs1mRFSDz3vc-UbuCdWJQ.jpg"/>
-    </item>
-    <item>
-      <title>Trump om Nobelbråket</title>
-      <description><![CDATA[USAs president mener at prisen ikke er politisk uavhengig.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/dagsnytt_atten/afb5df72-cf8e-4110-9b7f-b6469416e6f8_6037f2fe-2e85-4a60-a195-ecc3feaa3859_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/afb5df72-cf8e-4110-9b7f-b6469416e6f8_6037f2fe-2e85-4a60-a195-ecc3feaa3859_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>59:02</itunes:duration>
-      <pubDate>Thu, 03 Dec 2026 19:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/QhSAYmC8-xCLEil72FV81wumdHfeTTSohZQLb7gbO_mw.jpg"/>
     </item>
   </channel>
 </rss>

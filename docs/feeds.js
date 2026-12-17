@@ -126,7 +126,7 @@ const feeds = [
   {
     "id": "bok_i_p2",
     "title": "De 10 siste fra Åpen bok",
-    "season": "LATEST_SEASON",
+    "season": null,
     "enabled": true
   },
   {
