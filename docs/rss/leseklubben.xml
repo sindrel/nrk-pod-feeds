@@ -1,108 +1,87 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
   <channel>
-    <title>De 10 siste fra Leseklubben</title>
+    <title>De 7 siste fra Leseklubben</title>
     <link>https://sindrel.github.io/nrk-pod-feeds</link>
-    <description>Uoffisiell feed med de siste 10 episodene fra podkasten Leseklubben. Opphavsrett på innhold eies av NRK og ev. andre rettighetshavere. Se https://radio.nrk.no/podkast/leseklubben for mer informasjon.</description>
+    <description>Uoffisiell feed med de siste 7 episodene fra podkasten Leseklubben. Opphavsrett på innhold eies av NRK og ev. andre rettighetshavere. Se https://radio.nrk.no/podkast/leseklubben for mer informasjon.</description>
     <itunes:explicit>no</itunes:explicit>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 19 Nov 2026 13:11:53 +0000</lastBuildDate>
-    <pubDate>Thu, 19 Nov 2026 06:06:00 +0100</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:55:03 +0000</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 06:01:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/I6w79w9PsXM6sOlj7ZQELAx2Ju-xLFrtIHyGh3nJVwrg.jpg"/>
     <item>
-      <title>Søsterklokkene: Jentene som delte hud (1/63)</title>
-      <description><![CDATA[Lydboka er lest av Lars Mytting. Når du har hørt kapittel 1-4 kan du høre Leseklubben episode 2.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/37cbb8a6-aa9e-466b-8517-9bdf406de08f_7ff62d1c-c8b8-4a82-8a79-0d8ff949bb4f_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/leseklubben/37cbb8a6-aa9e-466b-8517-9bdf406de08f_7ff62d1c-c8b8-4a82-8a79-0d8ff949bb4f_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>10:39</itunes:duration>
-      <pubDate>Thu, 12 Nov 2026 06:01:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/PM4rrgZKVGlcYuIUY8k1XwhekkscGuzVFFzmD3AUu_EA.jpg"/>
+      <title>–  Vi har en pakt! (1:6) </title>
+      <description><![CDATA[Anne er skeptisk til bestselgere og livredd for «mansplaining» – men nå skal hun i leseterapi! Vil «Søsterklokkene» innfri? Til denne episoden trenger du ikke å ha lest noe på forhånd. Til neste episode leser vi til og med kapittelet «En gissen båt på stritt hav».]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/3007ee01-dda0-4d86-bd5e-341520b75389_e8eb53b2-bc8f-4b69-8fe9-be600f1432d0_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/leseklubben/3007ee01-dda0-4d86-bd5e-341520b75389_e8eb53b2-bc8f-4b69-8fe9-be600f1432d0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>38:28</itunes:duration>
+      <pubDate>Thu, 12 Nov 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/eC9_fVbLBavayIx8PRgNTgUxe8GnGW88SvlpmLnsy55w.jpg"/>
     </item>
     <item>
-      <title>Søsterklokkene: Stavkirken (2/63)</title>
-      <description><![CDATA[Lydboka er lest av Lars Mytting. Når du har hørt kapittel 1-4 kan du høre Leseklubben episode 2.
+      <title>Sexy duk og truse i kollektkurven (2:6)</title>
+      <description><![CDATA[Full begeistring over erotisk dukbretting. Anne elsker gudbrandsdøl-roast, dampende morkake og mimrer om truse på avveie i kirka. 
+I denne episoden diskuteres til og med kapittelet «En gissen båt på stritt hav».. Til neste episode leser vi til og med kapittelet «To ekorn var alt». ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/6677939d-7a57-4e34-8465-a512b5f30605_9f407964-6dba-4786-a52c-416c570cb04a_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/leseklubben/6677939d-7a57-4e34-8465-a512b5f30605_9f407964-6dba-4786-a52c-416c570cb04a_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>48:16</itunes:duration>
+      <pubDate>Thu, 19 Nov 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/eC9_fVbLBavayIx8PRgNTgUxe8GnGW88SvlpmLnsy55w.jpg"/>
+    </item>
+    <item>
+      <title>– Det er jo Da Vinci-koden! (3:6)</title>
+      <description><![CDATA[Anne kler seg som Mytting og har fotnote om pupper. Kristoffer overrasker med skjult beskjed. Stor Mytting-nyhet fra Christine!
+I denne episoden diskuteres til og med kapittelet «To ekorn var alt». Til neste episode leser vi til og med kapittelet «Kjærligheten skulle samme vei». ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/6c744087-3ddb-4a60-ad5f-1d047531d07f_eee0e976-fa0e-4e89-a6ab-6ca83de68fe2_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/leseklubben/6c744087-3ddb-4a60-ad5f-1d047531d07f_eee0e976-fa0e-4e89-a6ab-6ca83de68fe2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>49:31</itunes:duration>
+      <pubDate>Thu, 26 Nov 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/eC9_fVbLBavayIx8PRgNTgUxe8GnGW88SvlpmLnsy55w.jpg"/>
+    </item>
+    <item>
+      <title>Sexy gloseprøve, stank i kirka og farmor Astrid! (4:6)</title>
+      <description><![CDATA[Trekantdramaet tilspisser seg i Butangen. Anne tenker på farmor Astrid. Er Lars Mytting den Messias vi venter på i adventstiden?
+
+I denne episoden diskuteres til og med kapittelet «Kjærligheten skulle samme vei». Til neste episode leser vi til og med kapittelet «Der gråsørpen flyter».]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/b05428f8-f65c-4004-8ce6-e1682a98cd7f_0c3bca1f-7b48-418d-9a39-bc25a8ed7103_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/leseklubben/b05428f8-f65c-4004-8ce6-e1682a98cd7f_0c3bca1f-7b48-418d-9a39-bc25a8ed7103_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>58:06</itunes:duration>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/eC9_fVbLBavayIx8PRgNTgUxe8GnGW88SvlpmLnsy55w.jpg"/>
+    </item>
+    <item>
+      <title>– Veldig gøy å tulle med bergensere! (5:6) </title>
+      <description><![CDATA[Anne hyller gamle tømrere og Bergen-roast, men blir irritert av magisk befruktning. Full forvirring om Gerhard ligger under isen.
+
+I denne episoden diskuteres til og med kapittelet «Der gråsørpen flyter». Til neste episode leser vi resten av boka. ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/8e9a7d60-cd20-4869-8bee-a3dc572f67ce_65c8913b-b04a-4e97-b73d-c26973b6afe5_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/leseklubben/8e9a7d60-cd20-4869-8bee-a3dc572f67ce_65c8913b-b04a-4e97-b73d-c26973b6afe5_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>53:33</itunes:duration>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/eC9_fVbLBavayIx8PRgNTgUxe8GnGW88SvlpmLnsy55w.jpg"/>
+    </item>
+    <item>
+      <title>MYTTING-SPESIAL: – Jeg satt der og fødte og ropte!</title>
+      <description><![CDATA[Ventetiden er over! Lars Mytting er på plass for å svare om føding, fluefiske, dukbretting og Astrids skjebne.
+
 ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/62b0cd01-a526-483e-8b30-a6bc689d5aea_2d476ab6-fef3-400e-ae9a-c261fc49efdb_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/leseklubben/62b0cd01-a526-483e-8b30-a6bc689d5aea_2d476ab6-fef3-400e-ae9a-c261fc49efdb_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>10:01</itunes:duration>
-      <pubDate>Thu, 12 Nov 2026 06:02:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/PM4rrgZKVGlcYuIUY8k1XwhekkscGuzVFFzmD3AUu_EA.jpg"/>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/6ef327f2-ada9-4bfb-bbec-0ddbbc93ed4a_cf8959d7-3856-4352-a964-dd72df6aa584_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/leseklubben/6ef327f2-ada9-4bfb-bbec-0ddbbc93ed4a_cf8959d7-3856-4352-a964-dd72df6aa584_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>01:08:47</itunes:duration>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/eC9_fVbLBavayIx8PRgNTgUxe8GnGW88SvlpmLnsy55w.jpg"/>
     </item>
     <item>
-      <title>Søsterklokkene: Sølvklangen (3/63)</title>
-      <description><![CDATA[Lydboka er lest av Lars Mytting. Når du har hørt kapittel 1-4 kan du høre Leseklubben episode 2.
-]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/b79ee7f6-6324-4b55-9abd-9f17b96b492c_d4827b06-0bda-4dca-a821-ffdaef8d9f6d_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/leseklubben/b79ee7f6-6324-4b55-9abd-9f17b96b492c_d4827b06-0bda-4dca-a821-ffdaef8d9f6d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>35:06</itunes:duration>
-      <pubDate>Thu, 12 Nov 2026 06:03:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/PM4rrgZKVGlcYuIUY8k1XwhekkscGuzVFFzmD3AUu_EA.jpg"/>
-    </item>
-    <item>
-      <title>Søsterklokkene: En gissen båt på stritt hav (4/63)</title>
-      <description><![CDATA[Lydboka er lest av Lars Mytting. Når du har hørt kapittel 1-4 kan du høre Leseklubben episode 2.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/77bf29d7-5284-4c3b-87d8-386471deb793_58ed25bd-f19a-4693-a552-eb0227fa44d9_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/leseklubben/77bf29d7-5284-4c3b-87d8-386471deb793_58ed25bd-f19a-4693-a552-eb0227fa44d9_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>33:27</itunes:duration>
-      <pubDate>Thu, 12 Nov 2026 06:04:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/PM4rrgZKVGlcYuIUY8k1XwhekkscGuzVFFzmD3AUu_EA.jpg"/>
-    </item>
-    <item>
-      <title>Søsterklokkene: Fjellnissenes hemmelighet (5/63)</title>
-      <description><![CDATA[Lydboka er lest av Lars Mytting. Når du har hørt kapitlene 5-13, kan du høre Leseklubben episode 3.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/8519cead-9c6a-4dab-93d7-acc43e0afd84_62965ddd-8826-4e2b-8a55-ff56abfbbeac_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/leseklubben/8519cead-9c6a-4dab-93d7-acc43e0afd84_62965ddd-8826-4e2b-8a55-ff56abfbbeac_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>14:09</itunes:duration>
-      <pubDate>Thu, 19 Nov 2026 06:01:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/PM4rrgZKVGlcYuIUY8k1XwhekkscGuzVFFzmD3AUu_EA.jpg"/>
-    </item>
-    <item>
-      <title>Søsterklokkene: Kirkeklokker skal fortsatt ringe (6/63)</title>
-      <description><![CDATA[Lydboka er lest av Lars Mytting. Når du har hørt kapitlene 5-13, kan du høre Leseklubben episode 3.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/4fef87b0-ff65-4602-b744-3865c1bf05ca_29444aa2-25ab-4538-97d8-7af866008fbf_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/leseklubben/4fef87b0-ff65-4602-b744-3865c1bf05ca_29444aa2-25ab-4538-97d8-7af866008fbf_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>19:42</itunes:duration>
-      <pubDate>Thu, 19 Nov 2026 06:02:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/PM4rrgZKVGlcYuIUY8k1XwhekkscGuzVFFzmD3AUu_EA.jpg"/>
-    </item>
-    <item>
-      <title>Søsterklokkene: Guds finger pekte på Norge (7/63)</title>
-      <description><![CDATA[Lydboka er lest av Lars Mytting. Når du har hørt kapitlene 5-13, kan du høre Leseklubben episode 3.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/bccefb51-1fe4-4c06-9a9f-6890245d1815_16ca28c6-9c44-4efb-8efb-ab1e317fff71_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/leseklubben/bccefb51-1fe4-4c06-9a9f-6890245d1815_16ca28c6-9c44-4efb-8efb-ab1e317fff71_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>34:35</itunes:duration>
-      <pubDate>Thu, 19 Nov 2026 06:03:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/PM4rrgZKVGlcYuIUY8k1XwhekkscGuzVFFzmD3AUu_EA.jpg"/>
-    </item>
-    <item>
-      <title>Søsterklokkene: Hennes egen vinterfugl (8/63)</title>
-      <description><![CDATA[Lydboka er lest av Lars Mytting. Når du har hørt kapitlene 5-13, kan du høre Leseklubben episode 3.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/08c0c48a-95a4-4476-a028-10ce1a6a0f9d_4ae8064f-cb4d-4645-9cf2-06fb1c2b14ba_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/leseklubben/08c0c48a-95a4-4476-a028-10ce1a6a0f9d_4ae8064f-cb4d-4645-9cf2-06fb1c2b14ba_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>13:38</itunes:duration>
-      <pubDate>Thu, 19 Nov 2026 06:04:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/PM4rrgZKVGlcYuIUY8k1XwhekkscGuzVFFzmD3AUu_EA.jpg"/>
-    </item>
-    <item>
-      <title>Søsterklokkene: Smuldrede hundreår (9/63)</title>
-      <description><![CDATA[Lydboka er lest av Lars Mytting. Når du har hørt kapitlene 5-13, kan du høre Leseklubben episode 3.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/a7c9f7d6-35eb-48ec-99d3-374dc265d702_9e1ba29e-f529-417f-938d-c11b295b154d_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/leseklubben/a7c9f7d6-35eb-48ec-99d3-374dc265d702_9e1ba29e-f529-417f-938d-c11b295b154d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>05:24</itunes:duration>
-      <pubDate>Thu, 19 Nov 2026 06:05:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/PM4rrgZKVGlcYuIUY8k1XwhekkscGuzVFFzmD3AUu_EA.jpg"/>
-    </item>
-    <item>
-      <title>Søsterklokkene: Ordet med mothake (10/63)</title>
-      <description><![CDATA[Lydboka er lest av Lars Mytting. Når du har hørt kapitlene 5-13, kan du høre Leseklubben episode 3.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/f982e32d-3105-48ab-8702-44c100431dd0_a4e2e5ca-4c2f-4ddc-8639-10132cf85a20_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/leseklubben/f982e32d-3105-48ab-8702-44c100431dd0_a4e2e5ca-4c2f-4ddc-8639-10132cf85a20_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>23:53</itunes:duration>
-      <pubDate>Thu, 19 Nov 2026 06:06:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/PM4rrgZKVGlcYuIUY8k1XwhekkscGuzVFFzmD3AUu_EA.jpg"/>
+      <title>– Jeg gråt så hardt (6:6)</title>
+      <description><![CDATA[Tårene triller når gjengen oppsummerer «Søsterklokkene». Anne avgir dommen, og det avsløres neste bok og gjest.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/bf00b062-b2c5-4cba-b01e-eaf961c3a908_f022f614-6703-4dd6-b47e-535e3ee533d9_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/leseklubben/bf00b062-b2c5-4cba-b01e-eaf961c3a908_f022f614-6703-4dd6-b47e-535e3ee533d9_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>51:31</itunes:duration>
+      <pubDate>Thu, 17 Dec 2026 06:01:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/eC9_fVbLBavayIx8PRgNTgUxe8GnGW88SvlpmLnsy55w.jpg"/>
     </item>
   </channel>
 </rss>
