@@ -190,6 +190,12 @@ const feeds = [
     "enabled": true
   },
   {
+    "id": "dejpelistie",
+    "title": "De 10 siste fra Dejpelistie",
+    "season": null,
+    "enabled": true
+  },
+  {
     "id": "delfi_og_dolfy",
     "title": "De 10 siste fra Delfi og Dolfy",
     "season": null,
@@ -1514,7 +1520,7 @@ const feeds = [
     "id": "strid",
     "title": "De 10 siste fra Strid – de norske borgerkrigene",
     "season": null,
-    "enabled": false
+    "enabled": true
   },
   {
     "id": "stroemwasenius",

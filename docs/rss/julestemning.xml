@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:54:56 +0000</lastBuildDate>
-    <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:39:33 +0000</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAgK1R8WfsyVee1xJB96wR-w.jpg"/>
+    <item>
+      <title>Nå er det kaos!</title>
+      <description><![CDATA[Live har vært på både desperat julehandel og orgeløving. Ronny disker opp med en «Moscow Jul».]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/0b7e2313-146e-4565-939f-bca68a4dd097_474bbc1c-8f59-472a-a660-5e1a4191cdcb_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/0b7e2313-146e-4565-939f-bca68a4dd097_474bbc1c-8f59-472a-a660-5e1a4191cdcb_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>29:28</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/YolKamRSi40kuQQXXCUfKwXn3YuN6iP_HIvti-6fzoCw.jpg"/>
+    </item>
     <item>
       <title>Live får orgelkjeft</title>
       <description><![CDATA[Skimmer-pappaen kjefter på Live, det smakes på semifinalister, og Ronny har satt store krefter i sving for dagens lyden av jul.]]></description>
@@ -92,15 +101,6 @@
       <itunes:duration>30:19</itunes:duration>
       <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/H8150zWLVRhz3MaOzkVVZAk2kpDz0-TJGKMpmUqMBiIQ.jpg"/>
-    </item>
-    <item>
-      <title>Kverker vi dorullnissen nå?</title>
-      <description><![CDATA[Live og Ronny spør en mikrobiolog om å sjekke dorullene deres for bakterier. Og slaget om slaget får sin tetteste duell hittil!]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/83d6b495-7f09-4f47-a4fb-6051d40cee5d_dbe65840-9cc7-4b36-a87a-d55c91ca58d4_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/julestemning/83d6b495-7f09-4f47-a4fb-6051d40cee5d_dbe65840-9cc7-4b36-a87a-d55c91ca58d4_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>34:45</itunes:duration>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/Nia8ojmD4j1lRMcj59nb_gqOiwavmmxnwaXQ51lZnebg.jpg"/>
     </item>
   </channel>
 </rss>
