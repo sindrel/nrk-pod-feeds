@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:22:31 +0000</lastBuildDate>
-    <pubDate>Sun, 20 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:57:34 +0000</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAgK1R8WfsyVee1xJB96wR-w.jpg"/>
+    <item>
+      <title>Finalekakenes kamp</title>
+      <description><![CDATA[Det julebukkes, det spises krum, det spises smult, Live gruer seg til orgelkonsert og Ronny drar 20 år tilbake til Halden.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/d468fbbd-b21b-4fa3-ade7-4c517acf369b_dd4e7b82-60c3-4c29-ab38-a34e5872c30a_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/d468fbbd-b21b-4fa3-ade7-4c517acf369b_dd4e7b82-60c3-4c29-ab38-a34e5872c30a_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>33:03</itunes:duration>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/YvNnzBkEM9FZbSqand-Vgw6b832FIY-zFQKvEKnSui2Q.jpg"/>
+    </item>
     <item>
       <title>Trolldeig og Zimmermann</title>
       <description><![CDATA[Det rakner fullstendig når Live skal lage barndommens trolldeig. Heldigvis kan live musikk fra Zimmermann stå for julestemningen.]]></description>
@@ -93,15 +102,6 @@
       <itunes:duration>36:25</itunes:duration>
       <pubDate>Sat, 12 Dec 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/OEZ1jsRyJ-K3reIxlfk4eAtl4dvJgL2IZ7WZyWIznYeQ.jpg"/>
-    </item>
-    <item>
-      <title>Dorullnissedommen</title>
-      <description><![CDATA[Mikrobiolog Kaja er klar med bakterieprøvene fra Live og Ronnys dorullnisser, og fredagsjulecocktailen er «skumnisse sour».]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/1480eee9-1b5d-4ab4-a03c-1ff3ca9619e5_9dc1aa84-3ec2-4a77-b34a-a488396a5de9_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/julestemning/1480eee9-1b5d-4ab4-a03c-1ff3ca9619e5_9dc1aa84-3ec2-4a77-b34a-a488396a5de9_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>34:45</itunes:duration>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/wzdUP04VuN0_XGvGKai8ygQqwBrNsfuO7VMKPC7tBG8g.jpg"/>
     </item>
   </channel>
 </rss>
