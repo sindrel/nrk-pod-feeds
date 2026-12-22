@@ -1,4 +1,6 @@
 # Podcast Discovery Changelog  
+### 2026-12-22  
+- Added podcast 'Årets øyeblikk: Hva husker du best?' (`rets_oeyeblikk_hva_husker_du_best`)  
 ### 2026-12-18  
 - Updated podcast 'Hele historien' (`hele_historien`)  
 ### 2026-12-18  
