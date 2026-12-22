@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:57:34 +0000</lastBuildDate>
-    <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:56:51 +0000</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAgK1R8WfsyVee1xJB96wR-w.jpg"/>
+    <item>
+      <title>Lives orgelkonsert</title>
+      <description><![CDATA[Live har debutert som organist i Oslo domkirke. Og i badebombekalenderen blir enda en sensuell klassiker krysset med Alf Prøysen.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/db022798-0104-431d-8d25-d0598ba8900e_a92188a2-8101-4ab7-8e5c-cc53cb8dcc15_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/db022798-0104-431d-8d25-d0598ba8900e_a92188a2-8101-4ab7-8e5c-cc53cb8dcc15_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>31:50</itunes:duration>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/nLbtMRznOysESZWiLKd62wXZVWxgjim0tRtnlfaP_fgw.jpg"/>
+    </item>
     <item>
       <title>Finalekakenes kamp</title>
       <description><![CDATA[Det julebukkes, det spises krum, det spises smult, Live gruer seg til orgelkonsert og Ronny drar 20 år tilbake til Halden.]]></description>
@@ -93,15 +102,6 @@
       <itunes:duration>31:25</itunes:duration>
       <pubDate>Sun, 13 Dec 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/tELSDZfsg3AHW96n2zxvRAeX4WMXZrCqs4DWYNV2Ga-A.jpg"/>
-    </item>
-    <item>
-      <title>Litt av ett år</title>
-      <description><![CDATA[Live og Ronny oppsummerer 2026, og lytterne har sendt inn sine høydepunkter fra året som snart er over. ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/c203fb83-74cc-4785-b898-c13e5be801b1_0600b01b-3226-4f7e-80a2-d350873990c7_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/julestemning/c203fb83-74cc-4785-b898-c13e5be801b1_0600b01b-3226-4f7e-80a2-d350873990c7_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>36:25</itunes:duration>
-      <pubDate>Sat, 12 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/OEZ1jsRyJ-K3reIxlfk4eAtl4dvJgL2IZ7WZyWIznYeQ.jpg"/>
     </item>
   </channel>
 </rss>

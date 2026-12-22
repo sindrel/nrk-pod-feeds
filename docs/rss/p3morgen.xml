@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:57:49 +0000</lastBuildDate>
-    <pubDate>Mon, 21 Dec 2026 09:05:00 +0100</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:57:04 +0000</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 09:05:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/bves9kUqiqg2krwAadju1wvenvlLJmUI9qqQv4QrB8rA.jpg"/>
+    <item>
+      <title>Hennings russiske juletradisjon</title>
+      <description><![CDATA[Henning har en juletradisjon som han har lånt av en russisk musikkgruppe. Kan det være noe for Arin og Jonas?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/p3morgen/4632a93b-8fc0-4545-b299-fa0d7ca56cfa_5201eedc-dd27-4cfa-bc29-08060690e4bc_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/p3morgen/4632a93b-8fc0-4545-b299-fa0d7ca56cfa_5201eedc-dd27-4cfa-bc29-08060690e4bc_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>41:28</itunes:duration>
+      <pubDate>Tue, 22 Dec 2026 09:05:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/gcTo-vFakk-FCCzKXGAmagYyWE4Nmtp69xmttTkeGHTg.jpg"/>
+    </item>
     <item>
       <title>Arin skjønner ikke adventskalenderen sin</title>
       <description><![CDATA[Arin har fått et nytt visdomsord hver dag i julekalenderen sin, men hun skjønner ingenting. Klarer vi å tolke visdomsordene?]]></description>
@@ -92,15 +101,6 @@
       <itunes:duration>40:01</itunes:duration>
       <pubDate>Wed, 09 Dec 2026 10:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/A0iS4nlBfjCYiu6SAhasZQQizCe_1-vsygEC9jU9atAQ.jpg"/>
-    </item>
-    <item>
-      <title> Mannen bak «skal vi dele»</title>
-      <description><![CDATA[Den 12 år gamle sketsjen «Dele mat» har fått nytt liv på TikTok, og vi skal snakke med mannen bak, nemlig Jakob Schøyen Andersen. Vi skal også konfrontere Trygve Slagsvold Vedum med cowboyklærne han gikk med i går.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/p3morgen/c0b5d9ab-da03-4b9a-8ce4-5aa54bee2322_be681bae-4aec-4288-bd66-4f772933d1ff_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/p3morgen/c0b5d9ab-da03-4b9a-8ce4-5aa54bee2322_be681bae-4aec-4288-bd66-4f772933d1ff_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>47:31</itunes:duration>
-      <pubDate>Tue, 08 Dec 2026 10:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/4ezVnjwYzKXOsGsmQRgqpA09SYcUEQRhbQY9iBu36iig.jpg"/>
     </item>
   </channel>
 </rss>

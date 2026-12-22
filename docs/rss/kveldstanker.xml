@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:34:32 +0000</lastBuildDate>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:56:56 +0000</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/En_xP2amWxAhDtLbn8lnsgvmzEN1nzWO8xdy1x65rreA.jpg"/>
+    <item>
+      <title>Juleminner - med Miriam Våga</title>
+      <description><![CDATA[- Jeg har heldigvis massevis av uperfekte juleminner, forteller Miriam Våga]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/c16dfac7-7969-4d6f-8503-bb5fb1638421_82958fd5-b240-4cc6-b69d-85347bc7f797_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/c16dfac7-7969-4d6f-8503-bb5fb1638421_82958fd5-b240-4cc6-b69d-85347bc7f797_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>02:51</itunes:duration>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/aRIlWUZUajBD9lC3JJ6E8wiojXQUNgH2B41RSpAPMxIQ.jpg"/>
+    </item>
     <item>
       <title>Grøt - med Lia Ciobanu Andresen</title>
       <description><![CDATA[- Det verste jeg vet er grøt, forteller Lia Ciobanu Andresen.]]></description>
@@ -93,15 +102,6 @@
       <itunes:duration>02:34</itunes:duration>
       <pubDate>Wed, 18 Nov 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/MIaaiCXe_AzVkp3CFJ-YoA41qjANNIq2JqgQomYQq87Q.jpg"/>
-    </item>
-    <item>
-      <title>Dagbok - med Ingelin Røssland</title>
-      <description><![CDATA[Det er ein type bøker forfattaren Ingelin Røssland  aldri har likt - dagbøker.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/4bbe58d3-2478-4384-824b-3287680a3d44_b2ac9c14-e317-45c8-82a3-13e94ef7e710_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/4bbe58d3-2478-4384-824b-3287680a3d44_b2ac9c14-e317-45c8-82a3-13e94ef7e710_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>02:45</itunes:duration>
-      <pubDate>Tue, 17 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/ZKOUbqyomccDRNvQqWQj5gTlUTR5Jefxd3eKJ6pwHmDg.jpg"/>
     </item>
   </channel>
 </rss>
