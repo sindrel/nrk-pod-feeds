@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:56:51 +0000</lastBuildDate>
-    <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:05:32 +0000</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAgK1R8WfsyVee1xJB96wR-w.jpg"/>
+    <item>
+      <title>Grøt og kåte gummibjørner</title>
+      <description><![CDATA[Det blir grøten før grøten, Ronny utsettes for årets nest siste badebombekalender-luke, og Lives britiske gamle dame dukker opp. ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/9eefa001-15a1-4139-814b-fa1cab4b23e1_92e4155c-4060-49b7-9ab1-caa08a4a6739_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/9eefa001-15a1-4139-814b-fa1cab4b23e1_92e4155c-4060-49b7-9ab1-caa08a4a6739_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>31:25</itunes:duration>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/4X3YrIB0iC4bclvb2xhQoAwJ66-gAaM4yL3_SiWq2D5A.jpg"/>
+    </item>
     <item>
       <title>Lives orgelkonsert</title>
       <description><![CDATA[Live har debutert som organist i Oslo domkirke. Og i badebombekalenderen blir enda en sensuell klassiker krysset med Alf Prøysen.]]></description>
@@ -93,15 +102,6 @@
       <itunes:duration>32:28</itunes:duration>
       <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/6VUTdqPrr9D6xVubhHQDRANJ8oOkZyOhhmqd2Rh9jJIw.jpg"/>
-    </item>
-    <item>
-      <title>Vi ringer Saint Lucia!</title>
-      <description><![CDATA[Live er på besøk hos Ronny, og det blir safranquiz, langdistansetelefon, hjemme-hos reportasje og blindsmaking av lussekatter.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/c7fae7a1-a6b3-40b7-a166-08d74712d187_56e09880-ea00-4d2a-93a1-8c2f2249d7f0_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/julestemning/c7fae7a1-a6b3-40b7-a166-08d74712d187_56e09880-ea00-4d2a-93a1-8c2f2249d7f0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>31:25</itunes:duration>
-      <pubDate>Sun, 13 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/tELSDZfsg3AHW96n2zxvRAeX4WMXZrCqs4DWYNV2Ga-A.jpg"/>
     </item>
   </channel>
 </rss>
