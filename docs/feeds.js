@@ -187,7 +187,7 @@ const feeds = [
     "id": "debatten",
     "title": "De 10 siste fra Debatten",
     "season": null,
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "dejpelistie",
@@ -470,7 +470,7 @@ const feeds = [
     "id": "hallo_bablo",
     "title": "De 10 siste fra Hallo Bablo",
     "season": null,
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "harald_v",

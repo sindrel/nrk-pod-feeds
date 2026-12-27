@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:57:11 +0000</lastBuildDate>
-    <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:51:34 +0000</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/i6WpRMdSUR8U5mKLWBcDAAGgUEsgdUJWSTNFpFaD-XUg.jpg"/>
+    <item>
+      <title>Panelet: Ensomhet</title>
+      <description><![CDATA[Kan man være ensom i parforholdet? Panelet og psykolog Jan-Ole Hesselberg snakker om ensomhet, både i forhold og som singel.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/utro_haap_og_kjaerlighet/aa85cd80-7365-4f0f-82ca-09a679b84cb4_a638ff1c-57e5-485e-a561-fbc2654fdfdf_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/utro_haap_og_kjaerlighet/aa85cd80-7365-4f0f-82ca-09a679b84cb4_a638ff1c-57e5-485e-a561-fbc2654fdfdf_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>01:02:16</itunes:duration>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/xvITeIOWhvAGMurbf-p_EwtOMBlFZBirQb5YrALmomYg.jpg"/>
+    </item>
     <item>
       <title>Sunniva Gylver: Å elske og å miste</title>
       <description><![CDATA[Biskopen forteller om oppveksten, ekteskapet og sorgen etter tapet av ektemannen.]]></description>
@@ -93,15 +102,6 @@
       <itunes:duration>49:06</itunes:duration>
       <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/dyWrHlOmU9EHLr72IfMI4wWJFWiQOP2OTgzi28vNnxwA.jpg"/>
-    </item>
-    <item>
-      <title>Kurt Nilsen: Sammen igjen</title>
-      <description><![CDATA[Om møtet med kona på Idol, brudd, kjærlighetssorg og hvordan de fant tilbake til hverandre.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/utro_haap_og_kjaerlighet/85e45a0c-f3a0-42e0-b323-71bdff62c790_fd6f701e-f96d-4618-a7ea-c420afb2fcec_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/utro_haap_og_kjaerlighet/85e45a0c-f3a0-42e0-b323-71bdff62c790_fd6f701e-f96d-4618-a7ea-c420afb2fcec_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>48:27</itunes:duration>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/86w_C3O9GENuXvHoZBpjDAJ6SuWxRVWm7zrn-phF8fiQ.jpg"/>
     </item>
   </channel>
 </rss>
