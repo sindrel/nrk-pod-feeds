@@ -1312,7 +1312,7 @@ const feeds = [
     "id": "rets_oeyeblikk_hva_husker_du_best",
     "title": "De 10 siste fra Årets øyeblikk: Hva husker du best?",
     "season": null,
-    "enabled": false
+    "enabled": true
   },
   {
     "id": "revolusjonen",
