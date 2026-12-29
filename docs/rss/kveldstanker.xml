@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:09:11 +0000</lastBuildDate>
-    <pubDate>Mon, 28 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:01:16 +0000</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/En_xP2amWxAhDtLbn8lnsgvmzEN1nzWO8xdy1x65rreA.jpg"/>
+    <item>
+      <title>Etiopia - med Svein Sæter</title>
+      <description><![CDATA[Etiopia er eit land med kvite prikkar, fortel forfattaren Svein Sæter. Han har møtt 12 år gamle Alem som lagar dei.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/053c97f0-3dc1-4178-88fe-60928039948a_5851bc8c-4f1d-47ef-b14a-6e2d7bb8d600_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/053c97f0-3dc1-4178-88fe-60928039948a_5851bc8c-4f1d-47ef-b14a-6e2d7bb8d600_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>03:18</itunes:duration>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/5wWhHh0P4y7wm8X5dNHN4ANDF_rZAE1cpXHMxj7Dsy7A.jpg"/>
+    </item>
     <item>
       <title>Eventyrfuglen - med Terje Torkildsen</title>
       <description><![CDATA[Julen trenger ikke snø for å bli magisk, forteller forfatteren Terje Torkildsen. Hans mest magiske barndoms jul var snøfri.]]></description>
@@ -92,16 +101,6 @@
       <itunes:duration>02:26</itunes:duration>
       <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/Ly14kpNQz-45MmdbQ6ry2wgPgJfxEni9KvsX3wb0FY_Q.jpg"/>
-    </item>
-    <item>
-      <title>Kvile augo - med Marie Tveiten</title>
-      <description><![CDATA[- Før lurde eg skikkeleg på kva mi mommo meinte da ho sa  at noko var godt å kvile augo på. No veit eg det, fortel Marie Tveiten.
-]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/06a31be2-1a03-4a85-beb9-a25393f855f8_39d1ef31-ed82-4ffd-9fea-177d1fc4eaa3_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/06a31be2-1a03-4a85-beb9-a25393f855f8_39d1ef31-ed82-4ffd-9fea-177d1fc4eaa3_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>02:43</itunes:duration>
-      <pubDate>Wed, 25 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/t_oBRSQPU0b_s9PNphNWhg7Bv8PSti4zW1tjvPNj0pCA.jpg"/>
     </item>
   </channel>
 </rss>
