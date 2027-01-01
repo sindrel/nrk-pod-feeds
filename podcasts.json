@@ -285,7 +285,9 @@
         "id": "eventyrerne",
         "title": "De 10 siste fra Eventyrerne",
         "season": "LATEST_SEASON",
-        "enabled": false
+        "enabled": false,
+        "ignore": true,
+        "hidden": true
     },
     {
         "id": "eventyret_om_vazelina_bilopphoeggers",

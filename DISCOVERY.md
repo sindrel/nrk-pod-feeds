@@ -1,4 +1,6 @@
 # Podcast Discovery Changelog  
+### 2027-01-01  
+- Podcast 'Eventyrerne' is considered obsolete and will be ignored in the future (`eventyrerne`)  
 ### 2026-12-28  
 - Updated podcast 'Årets øyeblikk: Hva husker du best?' (`rets_oeyeblikk_hva_husker_du_best`)  
 ### 2026-12-27  
